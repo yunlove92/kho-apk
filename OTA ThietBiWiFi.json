@@ -223,10 +223,10 @@
       "category": "Tất cả"
     },
     {
-      "name": "VMTTV",
+      "name": "VIETMI TV",
       "version": "1.0",
-      "url": "https://github.com/yunlove92/kho-apk/releases/download/VMTTV/VMTTV.apk",
-      "category": "Tất cả"
+      "url": "https://vietmitv.id.vn/hotro/stats.php?app=vietmitv&source=direct",
+      "category": "Tivi"
     },
     {
       "name": "LaucherTV",
@@ -515,6 +515,12 @@
       "version": "1.0",
       "url": "https://github.com/yunlove92/kho-apk/releases/download/HHPANDATV/HHPandaTV-2.5.apk",
       "category": "Phim"
+    },
+    {
+      "name": "Liquid Launcher macOS",
+      "version": "1.0",
+      "url": "https://vietmitv.id.vn/hotro/stats.php?app=liquid&source=direct",
+      "category": "Launcher"
     }
   ],
   "categories": [
