@@ -545,6 +545,12 @@
       "version": "1.0",
       "url": "https://fiml4k.fun/api/apps/apk/tv-universal-release.apk?v=605b2305853aa0872233bdd35a109468509571c6dc9dd1330e78061eb35077bc",
       "category": "Phim"
+    },
+    {
+      "name": "Kênh Live ( bóng đá + phim + truyền hình )",
+      "version": "1.0",
+      "url": "https://github.com/yunlove92/kho-apk/releases/download/K%C3%AAnhlive/KenhLive-v7.3.0.apk",
+      "category": "Bóng đá / Thể thao"
     }
   ],
   "categories": [
