@@ -539,6 +539,12 @@
       "version": "1.0",
       "url": "https://clipbox.mov/download/clipbox.apk",
       "category": "Phim"
+    },
+    {
+      "name": "Film 4K ( PHIM )",
+      "version": "1.0",
+      "url": "https://fiml4k.fun/api/apps/apk/tv-universal-release.apk?v=605b2305853aa0872233bdd35a109468509571c6dc9dd1330e78061eb35077bc",
+      "category": "Phim"
     }
   ],
   "categories": [
