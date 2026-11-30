@@ -527,6 +527,12 @@
       "version": "1.0",
       "url": "https://tv.launchpad2.app/watch.apk",
       "category": "Tivi"
+    },
+    {
+      "name": "Langlangson ( Xem phim AI )",
+      "version": "1.0",
+      "url": "https://github.com/yunlove92/kho-apk/releases/download/Langlangson/Langlangson.apk",
+      "category": "Phim"
     }
   ],
   "categories": [
