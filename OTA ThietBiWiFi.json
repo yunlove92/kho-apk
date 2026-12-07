@@ -551,6 +551,12 @@
       "version": "1.0",
       "url": "https://github.com/yunlove92/kho-apk/releases/download/K%C3%AAnhlive/KenhLive-v7.3.0.apk",
       "category": "Bóng đá / Thể thao"
+    },
+    {
+      "name": "SCTV online",
+      "version": "1.0",
+      "url": "https://media.githubusercontent.com/media/ximaotv/khoapp/main/sctv.apk",
+      "category": "Tivi"
     }
   ],
   "categories": [
