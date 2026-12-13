@@ -587,6 +587,18 @@
       "version": "1.0",
       "url": "https://dl-tubetv.imedia.wiki/TSTube-YouTubeTV.apk",
       "category": "Youtube"
+    },
+    {
+      "name": "Kết nối Bluetooth ( tìm bluetooth )",
+      "version": "1.0",
+      "url": "https://github.com/yunlove92/kho-apk/releases/download/Bluetoothseach/base.apk",
+      "category": "Khác"
+    },
+    {
+      "name": "Bluetooth Scan ( Tìm Bluetooth)",
+      "version": "1.0",
+      "url": "https://github.com/yunlove92/kho-apk/releases/download/Bluetoothseach/base.1.apk",
+      "category": "Khác"
     }
   ],
   "categories": [
