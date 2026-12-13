@@ -575,6 +575,18 @@
       "version": "1.0",
       "url": "https://dl.tvlaunchers.com/tv.apk?utm_source=website&utm_medium=home&fbclid=IwSU9FWAWK3EBleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7A1CPoWhqfhJ7_lJDZLST7LrjSsagPSEOJ5fLvyOyYzA1_72lqeMMEz8dHL_aem_QXgVjvXLL8AwB8yVt_xudA",
       "category": "Launcher"
+    },
+    {
+      "name": "TS TUBE ( YOUTUBE )",
+      "version": "1.0",
+      "url": "https://dl-tubetv.imedia.wiki/TSTube.apk",
+      "category": "Youtube"
+    },
+    {
+      "name": "TS TUBE  MOD ( YOUTUBE TV )",
+      "version": "1.0",
+      "url": "https://dl-tubetv.imedia.wiki/TSTube-YouTubeTV.apk",
+      "category": "Youtube"
     }
   ],
   "categories": [
