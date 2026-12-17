@@ -59,19 +59,13 @@
       "name": "TV360",
       "apps": [
         "YouTube_TV_MOD",
-        "Google.app.for.Android.TV_7.10.202",
         "Dowloader",
         "THtv",
         "Sportx",
         "Getout 2end",
         "DL Store",
-        "Cho Phim TV",
-        "XemTV",
         "VietPlay TV",
         "TVPlus",
-        "Truyền Hình",
-        "Rạp Phim TV",
-        "Phim4K",
         "DL Tivi",
         "Sportstream",
         "File manager",
@@ -80,7 +74,10 @@
         "Đảophimtv",
         "Mephim",
         "Rapnha",
-        "VXMTV"
+        "Google.app.for.Android.TV_7.10.202",
+        "NVCMOVIE",
+        "Getout Vip +",
+        "XIMAO FILM"
       ]
     },
     "fpt": {
