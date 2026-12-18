@@ -103,12 +103,6 @@
       "category": "Phim"
     },
     {
-      "name": "Rạp Phim TV",
-      "version": "1.0",
-      "url": "https://github.com/yunlove92/kho-apk/releases/download/OTALVASHOP/R.p.Phim.TV.apk",
-      "category": "Phim"
-    },
-    {
       "name": "Phim4K",
       "version": "2.7.5",
       "url": "https://api.phim4k.space/adrtv.php",
@@ -619,7 +613,7 @@
       "category": "Tất cả"
     },
     {
-      "name": "Rapphim",
+      "name": "Rạp Phim Tv",
       "version": "1.0",
       "url": "https://rapphim.vip/download/androidtv",
       "category": "Phim"
