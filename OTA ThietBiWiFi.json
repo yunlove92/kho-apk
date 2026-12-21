@@ -629,6 +629,12 @@
       "version": "1.0",
       "url": "https://github.com/yunlove92/kho-apk/releases/download/getoutVip/getoutVip+.apk",
       "category": "Bóng đá / Thể thao"
+    },
+    {
+      "name": "Mâm phim",
+      "version": "1.0",
+      "url": "https://api.mamphim.site/android-tv/mamphim-1.0.0.apk",
+      "category": "Phim"
     }
   ],
   "categories": [
