@@ -647,6 +647,12 @@
       "version": "1.0",
       "url": "https://github.com/hakison/xiaomi/releases/download/khoapp1/sontv.apk",
       "category": "Tivi"
+    },
+    {
+      "name": "Metoo Tube",
+      "version": "1.0",
+      "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.1.1/MeeTubeTV_2.1.1_standard.apk",
+      "category": "Youtube"
     }
   ],
   "categories": [
