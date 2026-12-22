@@ -641,6 +641,12 @@
       "version": "1.0",
       "url": "https://ximaotv.github.io/app/VXMBrowser.apk",
       "category": "Khác"
+    },
+    {
+      "name": "SonTV ( Truyền Hình )",
+      "version": "1.0",
+      "url": "https://github.com/hakison/xiaomi/releases/download/khoapp1/sontv.apk",
+      "category": "Tivi"
     }
   ],
   "categories": [
