@@ -635,6 +635,12 @@
       "version": "1.0",
       "url": "https://api.mamphim.site/android-tv/mamphim-1.0.0.apk",
       "category": "Phim"
+    },
+    {
+      "name": "XVM BROWSER ( TRÌNH DUYỆT )",
+      "version": "1.0",
+      "url": "https://ximaotv.github.io/app/VXMBrowser.apk",
+      "category": "Khác"
     }
   ],
   "categories": [
