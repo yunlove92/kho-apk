@@ -4,10 +4,12 @@
     {
       "name": "Dự phòng 1",
       "enabled": true,
-      "url": "https://dvtshophcm.com/iptv/tvplus/playlist.m3u"
+      tvplus: "https://dvtshophcm.com/iptv/tvplus/playlist.m3u"
     },
-    https://dvtshophcm.com/iptv/tdshop/playlist.m3u
-    https://raw.githubusercontent.com/ngvhiem/IPTV/refs/heads/main/IPTV.m3u
+  td tv:  https://dvtshophcm.com/iptv/tdshop/playlist.m3u
+    vietplay : https://raw.githubusercontent.com/ngvhiem/IPTV/refs/heads/main/IPTV.m3u
+    TV CHANNEL : https://iptv-org.github.io/iptv/languages/vie.m3u
+     tthtv: "https://raw.githubusercontent.com/hai-crypto2026/listmytv/refs/heads/main/vip_full"
     {
       "name": "Dự phòng 2",
       "enabled": true,
