@@ -665,6 +665,12 @@
       "version": "1.0",
       "url": "https://tvlaunchers.com/download/com.kt.apps.media.xemtv.beta/iMedia-26.11.14.B.apk",
       "category": "Tivi"
+    },
+    {
+      "name": "Nhắc Con ( Giới hạn xem Youtube )",
+      "version": "1.0",
+      "url": "https://github.com/yunlove92/kho-apk/releases/download/Nhaccon/NhacCon-dien-thoai-2.0.1.apk",
+      "category": "Khác"
     }
   ],
   "categories": [
