@@ -133,9 +133,9 @@
       "category": "Tivi"
     },
     {
-      "name": "NVC PHIM",
+      "name": "NVC PHIM 2.4.8",
       "version": "1.0",
-      "url": "https://github.com/nvchienspt-maker/NVC-Phim/releases/download/v2.3.7/NVCPhim_v2.3.7-armeabi-v7a-release.apk",
+      "url": "https://github.com/nvchienspt-maker/NVC-Phim/releases/tag/v2.4.8",
       "category": "Phim"
     },
     {
