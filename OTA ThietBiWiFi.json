@@ -677,6 +677,12 @@
       "version": "1.0",
       "url": "https://github.com/datp1403/DogeFootball-Releases/releases/download/v1.6/DogeFootball-v1.6-arm32-release.apk",
       "category": "Bóng đá / Thể thao"
+    },
+    {
+      "name": "Côn Đảo TV ( BÓNG ĐÁ )",
+      "version": "1.0",
+      "url": "https://condaotv.b-cdn.net/download/ConDaoTV.apk",
+      "category": "Bóng đá / Thể thao"
     }
   ],
   "categories": [
