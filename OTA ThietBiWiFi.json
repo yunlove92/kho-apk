@@ -135,7 +135,7 @@
     {
       "name": "NVC PHIM 2.4.8",
       "version": "1.0",
-      "url": "https://github.com/nvchienspt-maker/NVC-Phim/releases/tag/v2.4.8",
+      "url": "https://github.com/nvchienspt-maker/NVC-Phim/releases/download/v2.4.8/NVCPhim_v2.4.8-arm64-v8a-release.apk",
       "category": "Phim"
     },
     {
@@ -231,7 +231,7 @@
     {
       "name": "NVCMOVIE",
       "version": "1.0",
-      "url": "https://github.com/nvchienspt-maker/NVC-Movie-TV/releases/tag/v3.6.2",
+      "url": "https://github.com/nvchienspt-maker/NVC-Movie-TV/releases/download/v3.6.2/NVC_Movie_v3.6.2.apk",
       "category": "Phim"
     },
     {
