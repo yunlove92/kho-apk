@@ -193,12 +193,6 @@
       "category": "Tất cả"
     },
     {
-      "name": "VXMTV",
-      "version": "1.0",
-      "url": "https://ximaotv.github.io/app/vietmitv.apk",
-      "category": "Tivi"
-    },
-    {
       "name": "TiviViet",
       "version": "1.0",
       "url": "https://github.com/yunlove92/kho-apk/releases/download/TiviViet/Tiviviet.apk",
@@ -683,6 +677,12 @@
       "version": "1.0",
       "url": "https://condaotv.b-cdn.net/download/ConDaoTV.apk",
       "category": "Bóng đá / Thể thao"
+    },
+    {
+      "name": "Flex phim TV ( PHIM )",
+      "version": "1.0",
+      "url": "https://flexphim.top/apk",
+      "category": "Phim"
     }
   ],
   "categories": [
